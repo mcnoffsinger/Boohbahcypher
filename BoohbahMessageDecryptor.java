@@ -79,6 +79,7 @@ public class BoohbahMessageDecryptor {
              System.out.println("==Boohbah Intelligence report==");
              System.out.println("Encrypted message: " + encryptedMessage);
              System.out.println("Decrypted message: " + decryptedMessage);
+             System.out.println("Mission Success!");
             
          } catch (IOException e) {
             // TODO: Handle the IOException appropriately
